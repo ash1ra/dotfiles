@@ -6,6 +6,7 @@ DIRS=(
 	"$HOME/dev/NN/tutorials"
 	"$HOME/dev/scripts"
 	"$HOME/dotfiles"
+	"$HOME/Documents/university/"
 )
 
 mapfile -t fzf_output < <(
