@@ -85,8 +85,8 @@ hl.config({
 		gaps_out         = 20,
 		border_size      = 1,
 		col              = {
-			active_border   = "rgba(eeeeeeee)",
-			inactive_border = "rgba(11111111)",
+			active_border   = "0xffeeeeee",
+			inactive_border = "0xff111111",
 		},
 		resize_on_border = false,
 		allow_tearing    = false,
@@ -100,9 +100,10 @@ hl.config({
 		inactive_opacity = 1.0,
 
 		shadow           = {
-			enabled = true,
-			range   = 5,
-			color   = "rgba(eeeeeeee)",
+			enabled        = true,
+			range          = 5,
+			color          = "0xffeeeeee",
+			color_inactive = "0xff111111",
 		},
 
 		blur             = {
@@ -253,10 +254,15 @@ hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("$HOME/dotfiles/hypr/.config/hypr/scr
 
 hl.bind(mainMod .. " + C", hl.dsp.window.close())
 
-hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "right" }))
-hl.bind(mainMod .. " + k", hl.dsp.focus({ direction = "up" }))
+hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + j", hl.dsp.focus({ direction = "down" }))
+hl.bind(mainMod .. " + k", hl.dsp.focus({ direction = "up" }))
+hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" }))
+
+hl.bind(mainMod .. " + SHIFT + H", hl.dsp.window.swap({ direction = "left" }))
+hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.swap({ direction = "down" }))
+hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.swap({ direction = "up" }))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.swap({ direction = "right" }))
 
 for i = 1, 10 do
 	local key = i % 10
