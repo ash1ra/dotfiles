@@ -4,6 +4,7 @@ DIRS=(
 	"$HOME/dev/NN"
 	"$HOME/dev/NN/tools"
 	"$HOME/dev/NN/tutorials"
+	"$HOME/dev/NN/practice"
 	"$HOME/dev/scripts"
 	"$HOME/dotfiles"
 	"$HOME/Documents/university/"
